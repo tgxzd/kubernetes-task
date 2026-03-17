@@ -1,0 +1,55 @@
+# Git
+.git
+.gitignore
+.claude
+
+# Documentation
+README.md
+DEPLOYMENT.md
+CREDENTIALS.md
+docs/
+plans/
+
+# IDE
+.idea
+.vscode
+
+# Dependencies (installed in container)
+node_modules/
+vendor/
+*.lock
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Local development
+docker-compose.yml
+
+# Cache and logs
+*.log
+storage/logs/*
+storage/framework/*
+bootstrap/cache/*
+
+# Testing
+tests/
+phpunit.xml
+.phpunit.result.cache
+
+# Build artifacts
+public/build/
+public/hot/
+public/storage/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Misc
+*.backup
+*.bak
+*.swp
+*.swo
+*~
